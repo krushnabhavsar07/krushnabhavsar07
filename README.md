@@ -1,15 +1,70 @@
-👨‍💻 Krushna Bhavsar
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=CSE+Student+%F0%9F%8E%93;Tech+Enthusiast+%F0%9F%9A%80;Learning+%7C+Building+%7C+Growing" />
+<!-- 🌌 KRUSHNA BHAVSAR | GITHUB PROFILE README --><h1 align="center">👋 Hey, I'm Krushna Bhavsar</h1><h3 align="center">
+  💻 Computer Science Engineering Student | 🚀 Aspiring Developer
+</h3><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Exploring+the+World+of+Technology;Building+Ideas+into+Reality;Learning+%7C+Building+%7C+Growing" />
 </p><p align="center">
-  💻 Computer Science Student &nbsp; | &nbsp; 🚀 Future Developer
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Code-Learning-blueviolet?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-Development-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Mindset-Growth-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Student-CSE-8B5CF6?style=for-the-badge&logo=academia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Development-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Mindset-Growth-16A34A?style=for-the-badge"/>
 </p>---
 
-«"Turning curiosity into code and ideas into reality."»
+🧑‍💻 About Me
 
-🌱 Always learning something new.
+Name: Krushna Bhavsar
+Role: Computer Science Engineering Student
+Interests:
+  - Software Development
+  - Artificial Intelligence
+  - Cloud Computing
+  - Technology & Innovation
+Currently: Learning and Building Projects
+Goal: Become a Skilled Software Engineer
+Motto: Learn. Build. Repeat.
+
+⚡ Tech Stack
+
+Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,html,css,js" />
+</p>Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,mysql,git,github,vscode,aws,arduino" />
+</p>🚀 Featured Projects
+
+Project| Description
+🎯 QuizBets Arena| Smart academic quiz and gamification platform
+🏠 Smart Home Automation| ESP32-based IoT automation
+🔐 Phishing Website Detector| Detecting suspicious websites
+👟 Shoe Store Website| Interactive e-commerce frontend
+
+📊 GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+</p>🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=12" />
+</p>🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+</p>🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>---
+
+<h3 align="center">
+  💜 "Dream. Code. Create. Repeat."
+</h3><p align="center">
+  ⭐ Thanks for visiting my profile!
+</p><!-- END OF README -->
