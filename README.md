@@ -1,62 +1,15 @@
-👋 Hey, I'm Krushna Bhavsar!
-
-💻 Computer Science Engineering Student | Aspiring Developer | Tech Explorer
+👨‍💻 Krushna Bhavsar
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9B7BFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Reality;Learning+%7C+Building+%7C+Growing;Future+Software+Developer+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=CSE+Student+%F0%9F%8E%93;Tech+Enthusiast+%F0%9F%9A%80;Learning+%7C+Building+%7C+Growing" />
+</p><p align="center">
+  💻 Computer Science Student &nbsp; | &nbsp; 🚀 Future Developer
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Code-Learning-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Development-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Mindset-Growth-success?style=for-the-badge"/>
 </p>---
 
-🚀 About Me
+«"Turning curiosity into code and ideas into reality."»
 
-- 🎓 Computer Science Engineering Student
-- 💡 Passionate about technology and innovation
-- 🌱 Exploring AI, Cloud Computing & Software Development
-- 🛠️ Building creative projects and practical solutions
-- 🎯 Always learning, experimenting and improving
-
-💻 Tech Stack
-
-Languages & Development
-
-- C
-- Python
-- HTML | CSS | JavaScript
-- AngularJS
-
-Tools & Technologies
-
-- Git & GitHub
-- VS Code
-- MySQL
-- AWS (Learning)
-- ESP32 & IoT
-
-🌟 Featured Projects
-
-Project| Description
-QuizBets Arena| Academic quiz and classroom gamification platform
-Smart Home Automation| ESP32-based IoT automation
-Phishing Website Detector| Website security detection project
-Shoe Store Website| Interactive e-commerce frontend
-
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>🔥 My Developer Mindset
-
-«"Dream it. Build it. Improve it. Repeat."»
-
-🌐 Connect With Me
-
-- 💼 LinkedIn: "My LinkedIn" (YOUR_LINKEDIN_URL)
-- 🐙 GitHub: "My GitHub" (https://github.com/YOUR_USERNAME)
-
----
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-  <br/>
-  <b>Let's learn, build and grow together. 🚀</b>
-</p>
+🌱 Always learning something new.
