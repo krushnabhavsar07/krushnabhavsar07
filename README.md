@@ -10,16 +10,16 @@
 
 🧑‍💻 About Me
 
-Name: Krushna Bhavsar
-Role: Computer Science Engineering Student
-Interests:
-  - Software Development
-  - Artificial Intelligence
-  - Cloud Computing
-  - Technology & Innovation
-Currently: Learning and Building Projects
-Goal: Become a Skilled Software Engineer
-Motto: Learn. Build. Repeat.
+Name: Krushna Bhavsar <br>
+Role: Computer Science Engineering Student <br>
+Interests: <br>
+  - Software Development <br>
+  - Artificial Intelligence <br>
+  - Cloud Computing <br>
+  - Technology & Innovation <br>
+Currently: Learning and Building Projects <br>
+Goal: Become a Skilled Software Engineer <br>
+Motto: Learn. Build. Repeat. <br>
 
 ⚡ Tech Stack
 
@@ -34,10 +34,10 @@ Languages
 </p>🚀 Featured Projects
 
 Project| Description
-🎯 QuizBets Arena| Smart academic quiz and gamification platform
-🏠 Smart Home Automation| ESP32-based IoT automation
-🔐 Phishing Website Detector| Detecting suspicious websites
-👟 Shoe Store Website| Interactive e-commerce frontend
+🎯 QuizBets Arena| Smart academic quiz and gamification platform <br>
+🏠 Smart Home Automation| ESP32-based IoT automation <br>
+🔐 Phishing Website Detector|  Detecting suspicious websites <br>
+👟 Shoe Store Website| Interactive e-commerce frontend <br>
 
 📊 GitHub Analytics
 
